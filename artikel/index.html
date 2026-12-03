@@ -33,12 +33,6 @@
   blockquote.quote p::before { content: "\201C"; position: absolute; left: 0; top: -.15rem; color: #c8102e; font-size: 3rem; line-height: 1; font-weight: bold; }
   blockquote.quote footer { margin: 1.4rem 0 0 2.2rem; font-family: "Helvetica Neue", Arial, sans-serif; font-weight: bold; font-size: 1rem; color: inherit; }
   blockquote.quote footer::before { content: ""; display: block; width: 2.2rem; height: 3px; background: #c8102e; margin-bottom: .9rem; }
-  details.books summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: .6rem; }
-  details.books summary::-webkit-details-marker { display: none; }
-  details.books summary { margin: 3rem 0 .5rem; }
-  details.books summary h2 { display: inline; margin: 0; }
-  details.books summary::after { content: "+"; font-size: 1.45rem; color: #888; }
-  details.books[open] summary::after { content: "–"; }
 </style>
 </head>
 <body>
@@ -94,28 +88,6 @@
       </ul>
   </section>
 
-  <section>
-    <details class="books">
-    <summary><h2>Bücher</h2></summary>
-    <p class="empty">Bücher, die mich geprägt haben.</p>
-      <ul>
-        <li><span class="y">2016</span><span class="t">Di schöni Fanny</span><span class="src">Pedro Lenz</span></li>
-        <li><span class="y">1975</span><span class="t">Shōgun</span><span class="src">James Clavell</span></li>
-        <li><span class="y">2022</span><span class="t">Tomorrow, and Tomorrow, and Tomorrow</span><span class="src">Gabrielle Zevin</span></li>
-        <li><span class="y">2003</span><span class="t">Shantaram</span><span class="src">Gregory David Roberts</span></li>
-        <li><span class="y">1982</span><span class="t">Das Geisterhaus</span><span class="src">Isabel Allende</span></li>
-        <li><span class="y">2025</span><span class="t">Für Polina</span><span class="src">Takis Würger</span></li>
-        <li><span class="y">1869</span><span class="t">Krieg und Frieden</span><span class="src">Lew Tolstoi</span></li>
-        <li><span class="y">2010</span><span class="t">Der Goalie bin ig</span><span class="src">Pedro Lenz</span></li>
-        <li><span class="y">2005</span><span class="t">Die Vermessung der Welt</span><span class="src">Daniel Kehlmann</span></li>
-        <li><span class="y">1954</span><span class="t">Bekenntnisse des Hochstaplers Felix Krull</span><span class="src">Thomas Mann</span></li>
-        <li><span class="y">1963</span><span class="t">Cat’s Cradle</span><span class="src">Kurt Vonnegut</span></li>
-        <li><span class="y">1926</span><span class="t">The Sun Also Rises</span><span class="src">Ernest Hemingway</span></li>
-        <li><span class="y">1952</span><span class="t">Jenseits von Eden</span><span class="src">John Steinbeck</span></li>
-        <li><span class="y">1969</span><span class="t">Der Pate</span><span class="src">Mario Puzo</span></li>
-      </ul>
-    </details>
-  </section>
 
   <footer>© 2026 Adrian Bührer</footer>
 </main>
